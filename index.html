@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Faijin Hak | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header><a class="logo" href="#home">HAK<span>.</span></a><button id="toggle" aria-label="Toggle navigation"
+            aria-expanded="false">☰</button>
+        <nav><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a
+                href="#education">Education</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a
+                href="#contact">Contact</a></nav>
+    </header>
+    <main>
+        <section id="home" class="hero">
+            <div>
+                <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+                <h1>Hi, I'm<br><span>Faijin Hak.</span></h1>
+                <h2>I'm a <span id="typing">Web Developer</span><span class="cursor">|</span></h2>
+                <p class="intro">Passionate about technology, creative design, and building digital experiences.</p>
+                <div class="actions"><a class="btn" href="#projects">View my work ↗</a><a class="btn outline"
+                        href="#contact">Contact me</a></div>
+            </div>
+            <div class="portrait"><img src="hak.jpg" alt="Profile photo placeholder" onerror="this.src='profile.svg'">
+            </div>
+        </section>
+        <section id="about" class="reveal">
+            <p class="eyebrow">01 / INTRODUCTION</p>
+            <h2>About <span>Me</span></h2>
+            <div class="panel">
+                <p>I am a Bachelor of Science in Information Technology graduate from Mindanao State University – Maguindanao. I have knowledge of basic programming, computer troubleshooting, and Microsoft Office applications, including Word, Excel, and PowerPoint.
+
+I am passionate about technology and eager to learn new skills, improve my technical knowledge, and gain practical experience in the IT industry. I am adaptable, hardworking, and committed to continuous learning and professional growth.</p>
+            </div>
+        </section>
+        <section id="skills" class="reveal">
+            <p class="eyebrow">02 / CAPABILITIES</p>
+            <h2>My <span>Skills</span></h2>
+            <div class="cards skills">
+                <article><b>HTML</b>
+                    <p>Semantic web structure</p>
+                    <div class="track"><i style="--level:85%"></i></div>
+                </article>
+                <article><b>CSS</b>
+                    <p>Responsive design</p>
+                    <div class="track"><i style="--level:80%"></i></div>
+                </article>
+                <article><b>JavaScript</b>
+                    <p>Interactive websites</p>
+                    <div class="track"><i style="--level:70%"></i></div>
+                </article>
+                <article><b>Git & GitHub</b>
+                    <p>Version control</p>
+                    <div class="track"><i style="--level:75%"></i></div>
+                </article>
+                <article><b>React & TypeScript</b>
+                    <p>Frontend development</p>
+                    <div class="track"><i style="--level:65%"></i></div>
+                </article>
+                <article><b>Problem Solving</b>
+                    <p>Continuous learning</p>
+                    <div class="track"><i style="--level:80%"></i></div>
+                </article>
+            </div><small>Illustrative skill levels — customize these to reflect your experience.</small>
+        </section>
+        <section id="education" class="reveal">
+            <p class="eyebrow">03 / ACADEMIC BACKGROUND</p>
+            <h2>My <span>Education</span></h2>
+            <article class="panel">
+                <p class="eyebrow">COLLEGE</p>
+                <h3>Mindanao State University – Maguindanao</h3>
+                <p>Degree: Bachelor of Science in Information Technology</p>
+                <p>Graduation year: 2025 - 2026</p>
+            </article>
+        </section>
+        <section id="experience" class="reveal">
+            <p class="eyebrow">04 / CAREER JOURNEY</p>
+            <h2>My <span>Experience</span></h2>
+            <article class="panel">
+                <p class="eyebrow">ON-THE-JOB TRAINING</p>
+                <h3>Department of Science and Technology – Region XII</h3>
+                <p>Frontend development, component implementation, and collaborative software development.</p>
+            </article>
+        </section>
+        <section id="projects" class="reveal">
+            <p class="eyebrow">05 / SELECTED WORK</p>
+            <h2>My <span>Projects</span></h2>
+            <div class="cards">
+                <article>
+                    <div class="project-icon">&lt;/&gt;</div>
+                    <h3>Cafe Website</h3>
+                    <p>A responsive digital menu built with HTML, CSS and JavaScript.</p><a
+                        href="https://rjdcoffee-alt.github.io/RJD_COFFEESHOP./" target="_blank" rel="noopener">View website
+                        ↗</a>
+                </article>
+                <article>
+                    <div class="project-icon">{ }</div>
+                    <h3>DOSTTrack</h3>
+                    <p>Frontend component development using React and TypeScript.</p>
+                </article>
+                <article>
+                    <div class="project-icon">FH.</div>
+                    <h3>Personal Portfolio</h3>
+                    <p>A responsive portfolio with interactive animations.</p>
+                </article>
+            </div>
+        </section>
+        <section id="contact" class="reveal">
+            <p class="eyebrow">06 / GET IN TOUCH</p>
+            <h2>Contact <span>Me</span></h2>
+            <div class="panel">
+                <h3>Let's work together.</h3>
+                <p>Email: faijinhak@gmail.com</p>
+                <p>Facebook: Faijin Daud Hak</p>
+                <p>Cotabato City</p>
+            </div>
+        </section>
+    </main>
+    <footer>© <span id="year"></span> Faijin Hak. All rights reserved.</footer>
+</body>
+
+</html>
